@@ -5,9 +5,9 @@ Welcome to the goodGames wiki!
 ## Primary Goals (Minimal Valuable Product Features)
 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
+* Users must create a unique screenname.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like reviewing games or liking reviews).
-* Users can see on each game if they have played it or not. Are able to sort by this.
 * Logged in users are directed to their profile page which displays their reviews.
 * Logged out users are directed to a page displaying several recent reviews.
 
@@ -20,9 +20,12 @@ Welcome to the goodGames wiki!
 
 4. Games
 * Games will be in a static library
+* NOT using api to populate library. will populate manually
+ - can use api to populate seed files
+ - store links to images as plain text in db, not store each image
 * users can search the library for games
 * users can read reviews of the games, and add their own reviews if logged in
-* users can search database by game name, platform, tags, genre, etc.
+* Users can see on each game on their shelf, if they have played it or want to play it. Are able to sort by this.
 
 5. Likes
 * Logged in users can like reviews.
@@ -42,7 +45,8 @@ Welcome to the goodGames wiki!
 8. Bonus Features
 ## Secondary Goals (Bonus Features)
 - Search across multiple models
-    + search by different game attributes (length, type, etc.)
+    + users(logged in or not) can search database by game name, platform, tags, genre, etc.
+    + logged in users can search their cabinet for games
 - Tags
     + list of small descriptions
 
