@@ -1,4 +1,4 @@
-"As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)".
+As a (INSERT ROLE HERE), I want to (INSERT ACTION HERE), so that I can (INSERT REASON HERE)
 =====================================================
 ........ Unregistered Users ..........
 
