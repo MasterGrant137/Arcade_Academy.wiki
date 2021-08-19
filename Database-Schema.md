@@ -30,8 +30,8 @@
 | Column Name | Data Type   |        details        |   
 | ----------- | ----------- |-----------------------|
 | id          | integer     |not null, primary key  |
-| users_id    | integer     | references users (id) |
-| games_id    | integer     | references games (id) |
+| user_id     | integer     | references users (id) |
+| game_id     | integer     | references games (id) |
 | have_played | boolean     |        not null       |
 
 
@@ -43,8 +43,8 @@
 | ----------- | ----------- |-----------------------|
 | id          | integer     |not null, primary key  |
 | reviews_body| text        | not null              |
-| users_id    | integer     | references users (id) |
-| games_id    | integer     | references games (id) |
+| user_id     | integer     | references users (id) |
+| game_id     | integer     | references games (id) |
 
 ***
 
@@ -53,6 +53,6 @@
 | Column Name | Data Type   |        details        |   
 | ----------- | ----------- |-----------------------|
 | id          | integer     |not null, primary key  |
-| users_id    | integer     | references users (id) |
-| games_id    | integer     | references games (id) |
+| user_id     | integer     | references users (id) |
+| game_id     | integer     | references games (id) |
 | like        | boolean     |                       |
