@@ -7,7 +7,7 @@
 ## Review Likes
 * signed-in users can like/unlike games
   * `POST /api/likes`
-  * `POST /api/likes`
+  * `PUT /api/likes` (for unliking or changing like state)
 * Bonus: signed-in users can like/unlike reviews of games
   * `POST /api/reviews/:review_id`
 
