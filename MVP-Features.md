@@ -54,6 +54,8 @@ Welcome to the goodGames wiki!
 - Interconnected friends
 - Game groups
 
+## This app will NOT:
+- be reflexive. Will only support desktop screen size
 
 
 
