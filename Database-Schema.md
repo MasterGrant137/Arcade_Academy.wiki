@@ -54,5 +54,5 @@
 | ----------- | ----------- |-----------------------|
 | id          | integer     |not null, primary key  |
 | user_id     | integer     | references users (id) |
-| game_id     | integer     | references games (id) |
+| review_id   | integer     | references games (id) |
 | like        | boolean     |                       |
