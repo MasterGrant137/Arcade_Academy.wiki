@@ -42,7 +42,7 @@
 | Column Name | Data Type   |        details        |   
 | ----------- | ----------- |-----------------------|
 | id          | integer     |not null, primary key  |
-| reviews_body| text        | not null              |
+| content     | text        | not null              |
 | user_id     | integer     | references users (id) |
 | game_id     | integer     | references games (id) |
 
