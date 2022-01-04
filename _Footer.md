@@ -1,1 +1,0 @@
-[Back to the Top](#arcade-academy-overview)
